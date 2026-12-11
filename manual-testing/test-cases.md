@@ -22,10 +22,10 @@ The purpose of this project is to verify the main functionalities of the applica
 | ID | Test Scenario | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
 | TC-001 | Valid Login | Successful login | User accessed Products page | PASS |
-| TC-002 | Invalid Password | Error message appears | Invalid credentials error displayed | PASS |
+| TC-002 | Invalid Password | Username and password do not match any user in this service | Invalid credentials error displayed | PASS |
 | TC-003 | Empty Login Fields | Validation appears | Username is required message displayed | PASS |
 | TC-004 | Add Product to Cart | Product added | Cart badge displayed 1 | PASS |
-| TC-005 | Remove Product | Product removed | Cart badge disappeared | PASS |
+| TC-005 | Remove Product | The product was successfully added to the cart. The cart badge displayed 1, and the "Add to cart" button changed to "Remove". | Cart badge disappeared | PASS |
 | TC-006 | View Shopping Cart | Product displayed | Product appeared with quantity 1 | PASS |
 | TC-007 | Empty Checkout Fields | Validation appears | First Name is required error displayed | PASS |
 | TC-008 | Sort Products by Price | Ascending price order | Products sorted from low to high | PASS |
