@@ -1,0 +1,42 @@
+
+# Manual Testing – SauceDemo
+
+## 1. Project Overview
+
+**Application:** SauceDemo  
+**Testing Type:** Manual Testing  
+**Project Type:** E-commerce Web Application
+
+## 2. Testing Scope
+
+The purpose of this project is to verify the main functionalities of the application, including:
+
+- User Login
+- Product Listing
+- Shopping Cart
+- Checkout Process
+- Product Sorting
+
+## 3. Test Cases
+
+| ID | Test Scenario | Expected Result | Status |
+|---|---|---|---|
+| TC-001 | Login with valid credentials | User should log in successfully | Not Run |
+| TC-002 | Login with invalid password | Error message should appear | Not Run |
+| TC-003 | Login with empty fields | Validation message should appear | Not Run |
+| TC-004 | Add a product to cart | Product should be added to cart | Not Run |
+| TC-005 | Remove a product from cart | Product should be removed | Not Run |
+| TC-006 | Open shopping cart | Selected products should be displayed | Not Run |
+| TC-007 | Continue checkout with empty fields | Required field validation should appear | Not Run |
+| TC-008 | Sort products by price | Products should be sorted correctly | Not Run |
+
+## 4. Test Environment
+
+- Browser: Google Chrome
+- Testing Type: Manual
+- Environment: SauceDemo Demo Website
+
+## 5. Test Execution
+Test execution results will be documented after running each test case.
+
+Test execution results will be documented after running each test case.
