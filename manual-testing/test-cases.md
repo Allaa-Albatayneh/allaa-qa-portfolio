@@ -22,7 +22,7 @@ The purpose of this project is to verify the main functionalities of the applica
 | ID | Test Scenario | Expected Result | Actual Result| Status |
 |---|---|---|---|---|
 | TC-001 | Login with valid credentials | User should log in successfully |User was redirected to the Products page successfully| Pass |
-| TC-002 | Login with invalid password | Error message should appear | Not Run |
+| TC-002 | Login with invalid password | Error message should appear | The application displayed: "Epic sadface: Username and password do not match any user in this service"|Pass |
 | TC-003 | Login with empty fields | Validation message should appear | Not Run |
 | TC-004 | Add a product to cart | Product should be added to cart | Not Run |
 | TC-005 | Remove a product from cart | Product should be removed | Not Run |
