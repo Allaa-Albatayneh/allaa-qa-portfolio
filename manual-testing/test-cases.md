@@ -27,7 +27,7 @@ The purpose of this project is to verify the main functionalities of the applica
 | TC-004 | Add a product to cart | Product should be added to cart |The product was added successfully, the cart icon displayed 1, and the button changed to Remove|Pass |
 | TC-005 | Remove a product from cart | Product should be removed |The product was removed successfully, the cart badge disappeared, and the button changed back to Add to cart| Pass |
 | TC-006 | Open shopping cart | Selected products should be displayed | Sauce Labs Backpack was displayed in the cart with quantity 1 and its price|Pass |
-| TC-007 | Continue checkout with empty fields | Required field validation should appear | Not Run |
+| TC-007 | Continue checkout with empty fields | Required field validation should appear | The application displayed: "Error: First Name is required"|Pass |
 | TC-008 | Sort products by price | Products should be sorted correctly | Not Run |
 
 ## 4. Test Environment
