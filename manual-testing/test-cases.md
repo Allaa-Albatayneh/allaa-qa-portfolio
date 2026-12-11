@@ -19,9 +19,9 @@ The purpose of this project is to verify the main functionalities of the applica
 
 ## 3. Test Cases
 
-| ID | Test Scenario | Expected Result | Status |
+| ID | Test Scenario | Expected Result | Actual Result| Status |
 |---|---|---|---|
-| TC-001 | Login with valid credentials | User should log in successfully | Pass |
+| TC-001 | Login with valid credentials | User should log in successfully |User was redirected to the Products page successfully| Pass |
 | TC-002 | Login with invalid password | Error message should appear | Not Run |
 | TC-003 | Login with empty fields | Validation message should appear | Not Run |
 | TC-004 | Add a product to cart | Product should be added to cart | Not Run |
