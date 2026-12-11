@@ -28,7 +28,7 @@ The purpose of this project is to verify the main functionalities of the applica
 | TC-005 | Remove a product from cart | Product should be removed |The product was removed successfully, the cart badge disappeared, and the button changed back to Add to cart| Pass |
 | TC-006 | Open shopping cart | Selected products should be displayed | Sauce Labs Backpack was displayed in the cart with quantity 1 and its price|Pass |
 | TC-007 | Continue checkout with empty fields | Required field validation should appear | The application displayed: "Error: First Name is required"|Pass |
-| TC-008 | Sort products by price | Products should be sorted correctly | Not Run |
+| TC-008 | Sort products by price | Products should be sorted correctly |Products were sorted from low to high price| Pass |
 
 ## 4. Test Environment
 
@@ -36,7 +36,20 @@ The purpose of this project is to verify the main functionalities of the applica
 - Testing Type: Manual
 - Environment: SauceDemo Demo Website
 
-## 5. Test Execution
-Test execution results will be documented after running each test case.
+## 5. Test Execution Summary
 
-Test execution results will be documented after running each test case.
+- Total Test Cases: 8
+- Executed: 8
+- Passed: 8
+- Failed: 0
+- Blocked: 0
+- Pass Rate: 100%
+
+## 6. Conclusion
+
+All eight executed test cases passed successfully.
+
+The main application functionalities, including login,
+shopping cart operations, checkout validation,
+and product sorting, behaved as expected
+during this testing session.
