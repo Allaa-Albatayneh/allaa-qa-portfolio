@@ -31,9 +31,7 @@ I am interested in software quality, identifying defects, improving user experie
 - Azure DevOps
 
 ## QA Projects
-
-Projects and practical testing examples will be added here.
-
+-
 ## Education
 
 Bachelor's Degree in Computer Engineering  
@@ -42,10 +40,9 @@ Yarmouk University – 2024
 ## Professional Development
 
 - QA Manual and Automation Testing Training
-- ISTQB Foundation Level syllabus
 - Agile and Scrum Fundamentals
 
 ## Contact
 
-LinkedIn:
+LinkedIn: https://www.linkedin.com/in/allaa-bataineh
 https://www.linkedin.com/in/allaa-bataineh
