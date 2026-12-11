@@ -25,7 +25,7 @@ The purpose of this project is to verify the main functionalities of the applica
 | TC-002 | Login with invalid password | Error message should appear | The application displayed: "Epic sadface: Username and password do not match any user in this service"|Pass |
 | TC-003 | Login with empty fields | Validation message should appear | The application displayed: "Epic sadface: Username is required"|Pass |
 | TC-004 | Add a product to cart | Product should be added to cart |The product was added successfully, the cart icon displayed 1, and the button changed to Remove|Pass |
-| TC-005 | Remove a product from cart | Product should be removed | Not Run |
+| TC-005 | Remove a product from cart | Product should be removed |The product was removed successfully, the cart badge disappeared, and the button changed back to Add to cart| Pass |
 | TC-006 | Open shopping cart | Selected products should be displayed | Not Run |
 | TC-007 | Continue checkout with empty fields | Required field validation should appear | Not Run |
 | TC-008 | Sort products by price | Products should be sorted correctly | Not Run |
